@@ -1,10 +1,12 @@
-# ANZ — From a brief to a finished film
+# ANZ — Watch 14 agents make a film
 
-[![ANZ demo reel cover with a frame from the Liquid Death sample spot](media/anz-cover.jpg)](media/anz-reel.mp4)
+**Top five at [No Slop Allowed, the 36 Labs × fal hackathon](https://luma.com/x0qhqiyl).**
 
-**[Watch the 34-second reel](media/anz-reel.mp4)** · Top five at [No Slop Allowed, the 36 Labs × fal hackathon](https://luma.com/x0qhqiyl)
+![Live replay of ANZ’s Louis Vuitton example. Agents light up around the brief and pass notes as story ideas are written and judged.](media/agents-in-conversation.gif)
 
-We built a studio that takes a creative brief and uses **14 agents** to turn it into a short film. The reel opens with a Liquid Death sample, goes inside the studio during a separate Louis Vuitton run, then plays the complete Liquid Death spot.
+The **writer**, **decision gate** and other agents pass notes around the brief. You can see which agent is working and what it is handing to the next one. This loop comes from the Louis Vuitton studio replay.
+
+[Watch the 34-second reel with sound](media/anz-reel.mp4). It shows the studio and a separate finished Liquid Death spot.
 
 ## Where the agents make a difference
 
