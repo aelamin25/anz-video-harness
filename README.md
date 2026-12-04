@@ -6,7 +6,7 @@ Give our harness a creative brief and it runs **14 agents** to research, write, 
 
 **Team ANZ** · Ahmed Elamin, Nicole Jiang and Zafer Siar Konyar
 
-[Watch a finished film](demo.mp4) · [See the hackathon](https://luma.com/x0qhqiyl)
+[Watch a finished film](final.mp4) · [See the hackathon](https://luma.com/x0qhqiyl)
 
 ## How a brief becomes a film
 ```mermaid
